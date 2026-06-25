@@ -1,0 +1,10 @@
+.vs/
+build/
+obj/
+Debug/
+Release/
+x64/
+*.pdb
+*.ilk
+*.obj
+*.log

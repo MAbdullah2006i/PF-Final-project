@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="M0 Main">
+      <UniqueIdentifier>{7D34B010-FC04-49D4-830B-4B87F1498F43}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="M1 File Handler">
+      <UniqueIdentifier>{0116F452-A29C-43C8-A4CF-9D31BE2739BF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="M2 Student Operations">
+      <UniqueIdentifier>{BC9AD8BA-2053-4197-9826-78CE3482AFDE}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="M3 Course Operations">
+      <UniqueIdentifier>{29015CC6-CB20-4D71-BC61-C294B5D0E577}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="M4 Attendance">
+      <UniqueIdentifier>{25730929-3DEE-4387-BF18-5F3349C0B661}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="M5 Grades">
+      <UniqueIdentifier>{EB9B9FC4-532C-40A8-AEB4-2B7F40294728}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="M6 Fee Tracker">
+      <UniqueIdentifier>{3C5E5105-3BE5-4386-8D3A-6E4033F4DBF5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="M7 Reports">
+      <UniqueIdentifier>{9BF2426F-EF46-46D8-B9C8-D73E3BB691F8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Data Files">
+      <UniqueIdentifier>{FC0A263D-E6CC-4BB3-B2A7-31A9C4486A88}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Documentation">
+      <UniqueIdentifier>{804E0761-F800-4059-A34F-D308C495FD18}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp"><Filter>M0 Main</Filter></ClCompile>
+    <ClCompile Include="M1_filehandler\filehandler.cpp"><Filter>M1 File Handler</Filter></ClCompile>
+    <ClCompile Include="M2_student_ops\student_ops.cpp"><Filter>M2 Student Operations</Filter></ClCompile>
+    <ClCompile Include="M3_course_ops\course_ops.cpp"><Filter>M3 Course Operations</Filter></ClCompile>
+    <ClCompile Include="M4_attendance\attendance.cpp"><Filter>M4 Attendance</Filter></ClCompile>
+    <ClCompile Include="M5_grades\grades.cpp"><Filter>M5 Grades</Filter></ClCompile>
+    <ClCompile Include="M6_fee_tracker\fee_tracker.cpp"><Filter>M6 Fee Tracker</Filter></ClCompile>
+    <ClCompile Include="M7_reports\reports.cpp"><Filter>M7 Reports</Filter></ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="M1_filehandler\filehandler.h"><Filter>M1 File Handler</Filter></ClInclude>
+    <ClInclude Include="M2_student_ops\student_ops.h"><Filter>M2 Student Operations</Filter></ClInclude>
+    <ClInclude Include="M3_course_ops\course_ops.h"><Filter>M3 Course Operations</Filter></ClInclude>
+    <ClInclude Include="M4_attendance\attendance.h"><Filter>M4 Attendance</Filter></ClInclude>
+    <ClInclude Include="M5_grades\grades.h"><Filter>M5 Grades</Filter></ClInclude>
+    <ClInclude Include="M6_fee_tracker\fee_tracker.h"><Filter>M6 Fee Tracker</Filter></ClInclude>
+    <ClInclude Include="M7_reports\reports.h"><Filter>M7 Reports</Filter></ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="students.txt"><Filter>Data Files</Filter></None>
+    <None Include="courses.txt"><Filter>Data Files</Filter></None>
+    <None Include="enrollments.txt"><Filter>Data Files</Filter></None>
+    <None Include="attendance_log.txt"><Filter>Data Files</Filter></None>
+    <None Include="fees.txt"><Filter>Data Files</Filter></None>
+    <None Include="README.md"><Filter>Documentation</Filter></None>
+    <None Include=".gitignore"><Filter>Documentation</Filter></None>
+  </ItemGroup>
+</Project>
